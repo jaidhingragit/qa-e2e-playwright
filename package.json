@@ -1,0 +1,16 @@
+{
+  "name": "qa-e2e-playwright",
+  "version": "1.0.0",
+  "description": "Playwright E2E test suite for Saucedemo using Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
